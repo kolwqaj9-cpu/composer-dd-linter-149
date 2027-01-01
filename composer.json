@@ -1,0 +1,18 @@
+{
+    "name": "determinationdata/dd-linter-149",
+    "description": "Zero-upload counterparty statutory risk linter wrapper (56,037-key offline index, 1 free hit, $149 unlock).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=packagist",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "DeterminationData\\DdLinter\\": "src/"
+        }
+    },
+    "bin": [
+        "bin/dd-linter-149"
+    ]
+}
