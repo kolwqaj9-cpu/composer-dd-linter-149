@@ -1,2 +1,12 @@
-# composer-dd-linter-149
-Composer thin wrapper (dd-linter-149)
+# dd-linter-149 (PHP Composer)
+
+Zero-upload counterparty statutory risk linter wrapper (56,037-key offline index, 1 free hit, $149 unlock).
+
+- Certificate gate: https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=packagist
+- Facts: 56,037-key offline index, 1 free decrypted official hit, $149 atomic unlock, Ed25519 certificate
+
+```php
+echo \DeterminationData\DdLinter\Gate::url('packagist');
+```
+
+Thin wrapper only; no dataset is bundled. The gate above issues the certificate tier.
